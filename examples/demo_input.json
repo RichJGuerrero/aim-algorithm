@@ -1,0 +1,24 @@
+{
+  "role": "duelist",
+  "rounds_played": 24,
+  "current_rr": 62,
+  "avg_rr_gain_loss": 5.5,
+  "recent_match_rr_diffs": [
+    18,
+    -3,
+    22,
+    10,
+    15,
+    5
+  ],
+  "first_blood_participation": 0.29,
+  "assists_per_round": null,
+  "vision_control_score": null,
+  "early_death_rate": 0.18,
+  "kast": 0.75,
+  "spike_actions_rate": 0.14,
+  "post_plant_win_rate": 0.58,
+  "assist_rate": 0.19,
+  "rank_tier": "Ascendant 2",
+  "agent_name": "Jett"
+}

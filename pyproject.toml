@@ -1,0 +1,11 @@
+[project]
+name = "aim_algorithm"
+version = "0.2.0"
+description = "AIM Algorithm core model"
+authors = [
+    {name="Richard Guerrero"}
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
